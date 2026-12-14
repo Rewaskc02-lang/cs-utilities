@@ -80,6 +80,86 @@ export const mockProblems: LeetCodeProblem[] = [
     companies: ["Amazon", "Google", "Meta", "Microsoft"],
     url: "https://leetcode.com/problems/number-of-islands/",
     topics: ["Array", "Depth-First Search", "Breadth-First Search"]
+  },
+  {
+    id: 20,
+    name: "Valid Parentheses",
+    difficulty: "Easy",
+    companies: ["Amazon", "Microsoft", "Google", "Bloomberg"],
+    url: "https://leetcode.com/problems/valid-parentheses/",
+    topics: ["String", "Stack"]
+  },
+  {
+    id: 21,
+    name: "Merge Two Sorted Lists",
+    difficulty: "Easy",
+    companies: ["Amazon", "Microsoft", "Apple"],
+    url: "https://leetcode.com/problems/merge-two-sorted-lists/",
+    topics: ["Linked List", "Recursion"]
+  },
+  {
+    id: 53,
+    name: "Maximum Subarray",
+    difficulty: "Medium",
+    companies: ["Amazon", "Microsoft", "Google", "LinkedIn"],
+    url: "https://leetcode.com/problems/maximum-subarray/",
+    topics: ["Array", "Divide and Conquer", "Dynamic Programming"]
+  },
+  {
+    id: 70,
+    name: "Climbing Stairs",
+    difficulty: "Easy",
+    companies: ["Amazon", "Adobe", "Apple"],
+    url: "https://leetcode.com/problems/climbing-stairs/",
+    topics: ["Math", "Dynamic Programming", "Memoization"]
+  },
+  {
+    id: 94,
+    name: "Binary Tree Inorder Traversal",
+    difficulty: "Easy",
+    companies: ["Microsoft", "Amazon", "Meta"],
+    url: "https://leetcode.com/problems/binary-tree-inorder-traversal/",
+    topics: ["Stack", "Tree", "Depth-First Search", "Binary Tree"]
+  },
+  {
+    id: 104,
+    name: "Maximum Depth of Binary Tree",
+    difficulty: "Easy",
+    companies: ["Amazon", "Google", "LinkedIn"],
+    url: "https://leetcode.com/problems/maximum-depth-of-binary-tree/",
+    topics: ["Tree", "Depth-First Search", "Breadth-First Search", "Binary Tree"]
+  },
+  {
+    id: 242,
+    name: "Valid Anagram",
+    difficulty: "Easy",
+    companies: ["Amazon", "Bloomberg", "Uber"],
+    url: "https://leetcode.com/problems/valid-anagram/",
+    topics: ["Hash Table", "String", "Sorting"]
+  },
+  {
+    id: 49,
+    name: "Group Anagrams",
+    difficulty: "Medium",
+    companies: ["Amazon", "Uber", "Meta"],
+    url: "https://leetcode.com/problems/group-anagrams/",
+    topics: ["Array", "Hash Table", "String", "Sorting"]
+  },
+  {
+    id: 322,
+    name: "Coin Change",
+    difficulty: "Medium",
+    companies: ["Google", "Amazon", "Uber"],
+    url: "https://leetcode.com/problems/coin-change/",
+    topics: ["Array", "Dynamic Programming", "Breadth-First Search"]
+  },
+  {
+    id: 238,
+    name: "Product of Array Except Self",
+    difficulty: "Medium",
+    companies: ["Amazon", "Meta", "Microsoft", "Apple"],
+    url: "https://leetcode.com/problems/product-of-array-except-self/",
+    topics: ["Array", "Prefix Sum"]
   }
 ];
 
