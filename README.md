@@ -47,6 +47,23 @@ There is no test suite. The `dev:admin`, `build:admin`, and `db:*` scripts in `p
 - `prisma/schema.prisma` and `prisma/seed.ts` describe a PostgreSQL schema intended for the separate admin project. This app does not connect to a database.
 - `app/sitemap.ts`, `app/robots.ts`, `app/manifest.ts`, `app/opengraph-image.tsx`, and `src/lib/metadata.ts` handle SEO metadata.
 
+## Contributing Data
+
+Problems, universities, and companies all live as plain arrays in `src/data/mockData.ts`, typed against the interfaces in `src/types/index.ts`. To add a problem:
+
+```ts
+{
+  id: 1,              // the real LeetCode problem number, to avoid collisions
+  name: "Two Sum",
+  difficulty: "Easy", // "Easy" | "Medium" | "Hard"
+  companies: ["Google", "Amazon"],
+  url: "https://leetcode.com/problems/two-sum/",
+  topics: ["Array", "Hash Table"]
+}
+```
+
+Universities and companies follow the same pattern against `University` and `Company` in `src/types/index.ts` — add an object to `mockUniversities` or `mockCompanies` with a unique `id`. Job and hackathon listings are hardcoded inside `src/components/Jobs.tsx` and `src/components/Hackathons.tsx` rather than in `mockData.ts`.
+
 ## Contributing
 
 Issues and pull requests are welcome. Before opening a PR, run `npm run lint`, `npm run type-check`, and `npm run build`; CI runs the same checks.
