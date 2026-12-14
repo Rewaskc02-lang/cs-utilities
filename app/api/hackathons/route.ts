@@ -1,5 +1,7 @@
 import { NextResponse } from 'next/server';
+import { Hackathon } from '@/types';
 
 export async function GET() {
-  return NextResponse.json({ hackathons: [] });
+  const hackathons: Hackathon[] = [];
+  return NextResponse.json({ hackathons });
 }

@@ -1,5 +1,7 @@
 import { NextResponse } from 'next/server';
+import { Internship } from '@/types';
 
 export async function GET() {
-  return NextResponse.json({ internships: [] });
+  const internships: Internship[] = [];
+  return NextResponse.json({ internships });
 }
