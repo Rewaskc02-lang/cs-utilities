@@ -1,11 +1,13 @@
 import { NextResponse } from 'next/server';
 import { mockCompanies } from '@/data/mockData';
+import { Company } from '@/types';
 
 export async function GET() {
   try {
-    return NextResponse.json({ companies: mockCompanies });
+    const companies: Company[] = mockCompanies;
+    return NextResponse.json({ companies });
   } catch (error) {
     console.error('Error fetching companies:', error);
-    return NextResponse.json({ companies: [] }, { status: 500 });
+    return NextResponse.json({ companies: [] as Company[] }, { status: 500 });
   }
 }

@@ -7,6 +7,18 @@ export interface LeetCodeProblem {
   topics: string[];
 }
 
+export interface ProblemResponse {
+  id: string;
+  name: string;
+  difficulty: 'EASY' | 'MEDIUM' | 'HARD';
+  description: string;
+  topics: string[];
+  companyTags: string[];
+  leetcodeUrl: string;
+  status: 'ACTIVE';
+  featured: boolean;
+}
+
 export interface University {
   id: number;
   name: string;
