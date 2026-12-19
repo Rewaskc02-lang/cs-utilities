@@ -66,7 +66,17 @@ Universities and companies follow the same pattern against `University` and `Com
 
 ## Contributing
 
-Issues and pull requests are welcome. Before opening a PR, run `npm run lint`, `npm run type-check`, and `npm run build`; CI runs the same checks.
+Issues and pull requests are welcome!
+
+1. Make sure you are using **Node 20** (matching CI).
+2. Fork the repository, create a feature branch, and install dependencies with `npm install`.
+3. Make your changes and run the verification checks before opening a PR (CI runs the same checks):
+
+```bash
+npm run lint
+npm run type-check
+npm run build
+```
 
 The project was started from a Lovable (gpt-engineer-app) scaffold, which accounts for the two bot commits in the history.
 
